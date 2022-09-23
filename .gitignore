@@ -14,11 +14,9 @@
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.vscode
 .prettierrc
 
 npm-debug.log*
@@ -39,7 +37,6 @@ yarn-error.log*
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -62,7 +59,6 @@ yarn-error.log*
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -85,7 +81,6 @@ yarn-error.log*
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -108,7 +103,6 @@ yarn-error.log*
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -116,3 +110,4 @@ yarn-error.log*
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+config.bat
